@@ -14,7 +14,7 @@ st.write("This dashboard predicts course demand and revenue using EduPro platfor
 
 @st.cache_data
 def load_data():
-    file = "EduPro Online Platform.xlsx"
+    file = "file = "edupro_project/EduPro Online Platform.xlsx""
     users = pd.read_excel(file, sheet_name="Users")
     teachers = pd.read_excel(file, sheet_name="Teachers")
     courses = pd.read_excel(file, sheet_name="Courses")
